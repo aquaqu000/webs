@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>vw, vh vs % 차이</title>
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 80vw;
+      height: 60vh;
+      background: #eee;
+      margin: 20px auto;
+      position: relative;
+      border: 2px solid #333;
+    }
+    .box-vw {
+      width: 50vw;
+      height: 20vh;
+      background: #8ecae6;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      color: #333;
+      padding: 10px;
+    }
+    .box-percent {
+      width: 50%;
+      height: 20%;
+      background: #ffb703;
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      color: #333;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>vw/vh vs % 단위 비교</h2>
+  <div class="container">
+    <div class="box-vw">
+      width: 50vw<br>
+      height: 20vh
+    </div>
+    <div class="box-percent">
+      width: 50%<br>
+      height: 20%
+    </div>
+  </div>
+  <p>
+    <strong>vw/vh</strong>: 뷰포트(브라우저 창) 기준<br>
+    <strong>%</strong>: 부모 요소(.container) 기준
+  </p>
+</body>
+</html>
