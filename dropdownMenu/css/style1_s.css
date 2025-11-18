@@ -1,0 +1,47 @@
+a{text-decoration: none; color:#000;}
+
+nav{
+    background: rgb(0, 153, 255);
+    padding:20px 0;
+}
+nav>ul{
+    display: flex;
+    position: relative;/* 기준을 준 */
+   /*  background: rgb(46, 64, 228);
+ */
+}
+nav>ul>li{position: relative;}
+nav>ul>li>a{
+    padding: 20px 20px;
+    text-transform: uppercase;/* 대문자로 바꿔줘 */
+    font-weight: bold;
+    color: #fff;
+}
+nav>ul>li>ul{
+    display: none;
+    position: absolute;
+    background: yellow;
+    top:36px;
+    width: 100%;
+}
+nav>ul:hover>li>ul{
+    display: block;
+     text-align: center; 
+  
+}
+nav>ul:hover>li>{
+    display: block;
+    text-align: center;
+
+
+   
+}
+nav>ul>li>ul>li:hover{
+    background: red;
+    
+}
+nav>ul>li>ul>a{
+    display: block;
+    padding: 20px;/* linlin 넓이 값을 가질 수 없다.  */
+
+}
